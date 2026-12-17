@@ -51,6 +51,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Blastiq**](https://blastiq.vercel.app/) | 3D artillery game for the browser with solo modes, live multiplayer rooms and leaderboards | Next.js · Three.js · Socket.IO |
+| [**Lele**](https://lele-transfer.vercel.app/) | Move photos, videos and files between iPhone and Windows PC over local Wi-Fi. No cable, cloud or account | Next.js · Fastify · SQLite |
 | [**2027 Pact**](https://2027pact.vercel.app) | Make an anonymous pact for 2027 and get email reminders to keep it. No sign-up needed | Next.js · Express · MongoDB |
 | [**RebelAI**](https://rebel-chat-bot.vercel.app/) | AI chatbot | AI · Web |
 | [**Certiva Backend**](https://github.com/JayWebtech/certiva_backend) | Open-source contribution: smart certificate issuing & verification | NestJS · TypeScript |
